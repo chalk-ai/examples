@@ -15,7 +15,7 @@ class Transaction:
     created_at: FeatureTime
 
     # True if the transaction was later confirmed as fraud.
-    # :tags: label
+    # :tags: classification-label
     is_fraud: bool
 
     account: "Account"
